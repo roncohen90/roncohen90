@@ -15,7 +15,7 @@ My path: technological matriculation with honors (computer science, programming,
 - Log analyzer: a small Python tool for triaging authentication logs
 - [Tiger Ball](https://github.com/roncohen90/tiger-ball): mobile game in Java/Android Studio
 - [Web projects](https://github.com/roncohen90/web-projects): jewelry studio site, K9 APEX dashboard, ZUG Social
-- [Orel Waizman Jewelry](https://github.com/roncohen90/orel-waizman-jewelry)
+- [Jewelry](https://github.com/roncohen90/jewelry)
 - [Appa Dashboard](https://github.com/roncohen90/appa-dashboard)
 - [Dog Training & Boarding](https://github.com/roncohen90/dog-training-boarding)
 - [Weight Competition](https://github.com/roncohen90/weight-competition)
