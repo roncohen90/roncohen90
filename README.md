@@ -13,5 +13,8 @@ My path: technological matriculation with honors (computer science, programming,
 ## Projects
 - Home lab: Raspberry Pi Linux server with Nextcloud, SQL, Cloudflare Tunnels and WAF, 2FA
 - Log analyzer: a small Python tool for triaging authentication logs
+- [Tiger Ball](https://github.com/roncohen90/tiger-ball): mobile game in Java/Android Studio
+- [Web projects](https://github.com/roncohen90/web-projects): jewelry studio site, K9 APEX dashboard, ZUG Social
+- [TryHackMe writeups](https://github.com/roncohen90/tryhackme-writeups)
 
 Based in Jerusalem, Israel. Open to SOC Analyst and information security roles in the Jerusalem area, or hybrid in Central Israel.
