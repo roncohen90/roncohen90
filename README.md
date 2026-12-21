@@ -1,16 +1,17 @@
-## Hi there 👋
+# Ron Cohen
 
-<!--
-**roncohen90/roncohen90** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+NOC Technician at Mega DC, moving into SOC and information security.
 
-Here are some ideas to get you started:
+My path: technological matriculation with honors (computer science, programming, app development, web), IDF combat soldier and commander, operational and managerial role at the Ministry of Defense, then CHCSS cybersecurity training at Kernelios and LPI Linux Essentials.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+- Networking: Cisco routing and switching, VLANs, Wireshark
+- Linux and Windows Server, Active Directory, GPO
+- Security tools: Nmap, Metasploit, SIEM familiarity, firewall and ACL, endpoint protection
+- Programming: Python, SQL, Java
+
+## Projects
+- Home lab: Raspberry Pi Linux server with Nextcloud, SQL, Cloudflare Tunnels and WAF, 2FA
+- Log analyzer: a small Python tool for triaging authentication logs
+
+Based in Jerusalem, Israel. Open to SOC Analyst and information security roles in the Jerusalem area, or hybrid in Central Israel.
